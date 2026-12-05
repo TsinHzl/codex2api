@@ -1,0 +1,25 @@
+auth/kiro_identity.go
+  335bf3d13de337b7 1-44
+auth/kiro_identity_test.go
+  335bf3d13de337b7 1-4,6-15,17-20,22-25,27-30,32-35,37-57,59-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.20",
+  "base_commit_sha": "1068e3e90cefe825b34f57f9eee76c9b5c8ea87a",
+  "prompts": {
+    "335bf3d13de337b7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aa5dbf8c-43ff-4dd4-bfa5-58c2698e1897",
+        "model": "deepseek-v4.1-flash-1017"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 120,
+      "total_deletions": 0,
+      "accepted_lines": 102,
+      "overriden_lines": 6
+    }
+  }
+}
