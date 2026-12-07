@@ -1,0 +1,25 @@
+admin/kiro_accounts_test.go
+  fada262abc24055b 330-359
+admin/kiro_accounts.go
+  fada262abc24055b 239,242,324,329,347-352,354-360,363-372,374-375
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.20",
+  "base_commit_sha": "95daeff803f06b0abb81c701d493469734e7c51b",
+  "prompts": {
+    "fada262abc24055b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6868a8b5-9a8f-4bb4-8ce6-0d0ef5674713",
+        "model": "glm-5.4"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 62,
+      "total_deletions": 17,
+      "accepted_lines": 60,
+      "overriden_lines": 0
+    }
+  }
+}
