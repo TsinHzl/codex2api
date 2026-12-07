@@ -1,0 +1,53 @@
+admin/kiro_accounts.go
+  fada262abc24055b 358-359
+auth/kiro_identity.go
+  fada262abc24055b 17-19
+docs/KIRO.md
+  fada262abc24055b 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.20",
+  "base_commit_sha": "5138bf25a0f9e2e76c5a776b19f2815e37986e2e",
+  "prompts": {
+    "cb87e0c7fc4ee0f3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b5eaa3a2-1143-47ed-a7b8-c61718714673",
+        "model": "glm-5.4"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 188,
+      "total_deletions": 0,
+      "accepted_lines": 188,
+      "overriden_lines": 0
+    },
+    "d510cceff28ddf43": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd31cd36-6da9-4e2c-a05d-69b4dfc06392",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 190,
+      "total_deletions": 0,
+      "accepted_lines": 190,
+      "overriden_lines": 0
+    },
+    "fada262abc24055b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6868a8b5-9a8f-4bb4-8ce6-0d0ef5674713",
+        "model": "glm-5.4"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 6,
+      "total_deletions": 6,
+      "accepted_lines": 6,
+      "overriden_lines": 0
+    }
+  }
+}
