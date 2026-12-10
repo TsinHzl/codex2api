@@ -1,0 +1,53 @@
+admin/usage_geo_test.go
+  fc4c854cf036e11c 28-30,91
+.github/workflows/release.yml
+  fc4c854cf036e11c 70-71
+admin/usage_geo.go
+  fc4c854cf036e11c 71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.20",
+  "base_commit_sha": "73f942fe35b8e666ca0d72b7e6e199028afa9176",
+  "prompts": {
+    "5aa356ace1b0b57c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "02d1e3ad-df09-4e29-ab8e-2f229b17edf7",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 82,
+      "total_deletions": 0,
+      "accepted_lines": 82,
+      "overriden_lines": 0
+    },
+    "9df358e5553c8e8a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1f2b822d-34c0-4af2-a457-bb2e31f9126b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 95,
+      "total_deletions": 0,
+      "accepted_lines": 95,
+      "overriden_lines": 0
+    },
+    "fc4c854cf036e11c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4f69fe7e-ef56-41ab-8e28-ec2c6a1df8b5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 7,
+      "total_deletions": 1,
+      "accepted_lines": 7,
+      "overriden_lines": 0
+    }
+  }
+}
