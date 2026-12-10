@@ -1,0 +1,41 @@
+database/postgres.go
+  fc4c854cf036e11c 4456
+frontend/src/types.ts
+  fc4c854cf036e11c 3824
+go.mod
+  fc4c854cf036e11c 17
+frontend/src/pages/Usage.tsx
+  fc4c854cf036e11c 2575-2584,2821-2825
+Dockerfile
+  fc4c854cf036e11c 51
+admin/usage_geo.go
+  fc4c854cf036e11c 1-106
+admin/usage_geo_test.go
+  fc4c854cf036e11c 1-180
+admin/geodata/README.md
+  fc4c854cf036e11c 1-12
+admin/handler.go
+  fc4c854cf036e11c 8710,8743
+admin/geodata/ip2region.LICENSE
+  fc4c854cf036e11c 1-225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.20",
+  "base_commit_sha": "a05910538871427d40ba2cbbf99f5620f00051d3",
+  "prompts": {
+    "fc4c854cf036e11c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4f69fe7e-ef56-41ab-8e28-ec2c6a1df8b5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 544,
+      "total_deletions": 3,
+      "accepted_lines": 544,
+      "overriden_lines": 0
+    }
+  }
+}
