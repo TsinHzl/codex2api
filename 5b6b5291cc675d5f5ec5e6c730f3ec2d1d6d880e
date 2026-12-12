@@ -1,0 +1,40 @@
+proxy/model_registry.go
+  d78f9e87a79ff012 80-81,156
+proxy/anthropic_test.go
+  d78f9e87a79ff012 1304-1342
+proxy/model_registry_test.go
+  d78f9e87a79ff012 28-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.20",
+  "base_commit_sha": "5b6b5291cc675d5f5ec5e6c730f3ec2d1d6d880e",
+  "prompts": {
+    "41e9991894f52ff2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2a72728a-909c-4066-aa22-8cdfe22bac03",
+        "model": "glm-5.4"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 462,
+      "total_deletions": 0,
+      "accepted_lines": 462,
+      "overriden_lines": 0
+    },
+    "d78f9e87a79ff012": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1a5d7f2f-dbfa-463f-9fcc-ae307027d9ca",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 77,
+      "total_deletions": 1,
+      "accepted_lines": 77,
+      "overriden_lines": 0
+    }
+  }
+}
